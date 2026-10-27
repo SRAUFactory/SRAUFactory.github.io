@@ -16,15 +16,15 @@ SRAU Factory は2014年創業のフリーランスエンジニア・プロジェ
 
 各リポジトリや活動実績から集計した、最近頻繁に使用されている技術トップ10は以下の通りです。
 
-1. JavaScript
-2. TypeScript
-3. Svelte
-4. Go
+1. Python
+2. Go
+3. JavaScript
+4. TypeScript
 5. Swift
-6. Dart / Flutter
-7. Ruby on Rails
-8. Vue.js
-9. Python
+6. Svelte
+7. Dart / Flutter
+8. Ruby on Rails
+9. Vue.js
 10. GraphQL
 
 ## 主要スキル
