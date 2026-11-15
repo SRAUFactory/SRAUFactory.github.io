@@ -167,22 +167,22 @@ body {
     background-color: #1e4aa0;
 }
 
-/* Services Section */
-.services-section {
+/* Products Section */
+.products-section {
     background-color: white;
 }
 
-.services-list {
+.products-list {
     list-style: none;
     max-width: 500px;
     margin: 0 auto;
 }
 
-.services-list li {
+.products-list li {
     margin: 1rem 0;
 }
 
-.services-list a {
+.products-list a {
     display: block;
     padding: 1rem;
     background-color: #2B66C9;
@@ -192,7 +192,7 @@ body {
     transition: background-color 0.3s;
 }
 
-.services-list a:hover {
+.products-list a:hover {
     background-color: #1e4aa0;
 }
 
