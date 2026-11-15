@@ -174,17 +174,19 @@ body {
 
 .products-list {
     list-style: none;
-    max-width: 500px;
-    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
 }
 
 .products-list li {
-    margin: 1rem 0;
+    margin: 0;
 }
 
 .products-list a {
-    display: block;
-    padding: 1rem;
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
     background-color: #2B66C9;
     color: white;
     border-radius: 5px;
