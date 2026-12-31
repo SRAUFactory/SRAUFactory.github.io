@@ -139,7 +139,7 @@ body {
     font-size: 1.1rem;
 }
 
-.hero-section h2 {
+.hero-section h1 {
     font-size: 3rem;
     margin-bottom: 1.5rem;
 }
@@ -366,7 +366,7 @@ body {
         font-size: 1.5rem;
     }
 
-    .hero-section h2 {
+    .hero-section h1 {
         font-size: 2rem;
     }
 
