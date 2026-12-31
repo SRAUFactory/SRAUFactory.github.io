@@ -2,17 +2,21 @@
 const menuToggle = document.getElementById('menuToggle');
 const mobileMenu = document.getElementById('mobileMenu');
 
+function setMenuOpen(isOpen) {
+    menuToggle.classList.toggle('active', isOpen);
+    mobileMenu.classList.toggle('active', isOpen);
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+}
+
 menuToggle.addEventListener('click', function() {
-    menuToggle.classList.toggle('active');
-    mobileMenu.classList.toggle('active');
+    setMenuOpen(!mobileMenu.classList.contains('active'));
 });
 
 // Close menu when clicking on a link
 const menuLinks = mobileMenu.querySelectorAll('a');
 menuLinks.forEach(link => {
     link.addEventListener('click', function(e) {
-        menuToggle.classList.remove('active');
-        mobileMenu.classList.remove('active');
+        setMenuOpen(false);
     });
 });
 
@@ -22,8 +26,7 @@ document.addEventListener('click', function(event) {
     const isClickOnToggle = menuToggle.contains(event.target);
 
     if (!isClickInsideMenu && !isClickOnToggle && mobileMenu.classList.contains('active')) {
-        menuToggle.classList.remove('active');
-        mobileMenu.classList.remove('active');
+        setMenuOpen(false);
     }
 });
 
