@@ -1,0 +1,16 @@
+# 検索・引用は許可
+User-agent: *
+Allow: /
+
+# AI学習を拒否する共通の意思表示（IETFで検討中の草案）
+User-Agent: __usage_ai-training
+Disallow: /
+
+# 学習用クローラー・学習利用の制御トークン
+User-agent: GPTBot
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Applebot-Extended
+Disallow: /
+
+Sitemap: https://sraufactory.github.io/sitemap.xml

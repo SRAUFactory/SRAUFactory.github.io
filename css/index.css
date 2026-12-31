@@ -201,6 +201,14 @@ body {
     background-color: #1e4aa0;
 }
 
+.product-description {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #2B66C9;
+    text-align: center;
+    line-height: 1.5;
+}
+
 /* Stacks Section */
 .stacks-section {
     background-color: white;
